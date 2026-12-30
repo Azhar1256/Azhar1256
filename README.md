@@ -9,7 +9,7 @@ I work out what to build and how sure we can be about it. I have 2+ years as a b
 ---
 
 ### Now
-- **Master of Business Analytics**, Macquarie University (2025–2027). Distinction average, Vice-Chancellor's International Scholarship (top 1%)
+- **Master of Business Analytics**, Macquarie University (2025–2027). 12 of 16 units completed with three High Distinctions, Vice-Chancellor's International Scholarship (top 1%)
 - Open to **business analyst, data analyst, product and consulting** roles in Sydney
 
 ### Experience
